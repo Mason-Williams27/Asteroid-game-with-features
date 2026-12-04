@@ -10,6 +10,8 @@ class Stars(CircleShape):
         # might need to create a star class
         self.player = player_position
         self.stars: list[Star] = []
+        self.accel = 0.0
+        self.rotation = 0
         self.colors = [
 
     "#B2B2B2",  # Pure White (Brightest)
@@ -80,12 +82,15 @@ class Stars(CircleShape):
        
         
         
+    def rotate(self, dt: float) -> None:
         
+        self.rotation += self.player.rotation * dt
+        # to make left and right movement slower
         
     def draw(self, screen: pygame.Surface):
         
         for star in self.stars:
-            pygame.draw.circle(screen, star.color, (star.position.x - self.player.position.x * .5 , star.position.y - self.player.position.y * .5), self.radius)
+            pygame.draw.circle(screen, star.color, (star.position.x - self.accel , star.position.y - self.rotation), self.radius)
 
 
     def spawn_star(self):
@@ -95,6 +100,25 @@ class Stars(CircleShape):
             i += 1
             
             
+    def update(self, dt):
+            keys = pygame.key.get_pressed()
+            boost = False
+            # friction will multiply by percent e.g. 0.95 which decreases velocity(gradual speed)
+            if keys:
+    
+                    if keys[pygame.K_LSHIFT] and keys[pygame.K_w]:
+                        boost = True
+                        
+                    if boost:
+                        self.accel += 100 * dt 
+                    if keys[pygame.K_w]:
+                        self.accel += 200 * dt
+                    if keys[pygame.K_a]:
+                        self.rotate(dt)
+                    if keys[pygame.K_s]:
+                        self.accel -= 200 * dt
+                    if keys[pygame.K_d]:
+                        self.rotate(-dt)
 class Star(CircleShape):
     def __init__(self, x: float, y: float, colors: str, radius: int) -> None:
         super().__init__(x,y, radius)
