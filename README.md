@@ -8,11 +8,17 @@ Navigate your spaceship, dodge incoming asteroids, and rack up points!
 
 ## 🎮 Features
 
-- <!-- e.g. Ship rotation, thrust, and shooting -->
-- <!-- e.g. Asteroids split into smaller fragments when hit -->
-- <!-- e.g. Score tracking with high score system -->
-- <!-- e.g. Power-ups (wave, rapid fire, bomb.) -->
-- <!-- e.g. Particle effects / sound effects -->
+ Ship rotation, thrust, and shooting 
+
+ Animated Asteroids & Bullets
+ 
+ Asteroids split into smaller fragments when hit 
+ 
+ Score tracking with high score system
+ 
+ Power-ups (wave, rapid fire, bomb.)
+ 
+ Particle effects / sound effects
 
 ## 📋 Requirements
 
@@ -20,6 +26,29 @@ Navigate your spaceship, dodge incoming asteroids, and rack up points!
 - Pygame
 
 ## 🚀 Getting Started
+
+🕹️ Controls
+
+Key	Action
+A / D	— Rotate
+
+W — Thrust
+
+S — Reverse
+
+Space —	Shoot
+
+Q — Restart
+
+Esc —	Quit
+
+🏆 Scoring
+Asteroid	Points
+Large	25
+Medium	50
+Small	100
+
+
 
 ### Clone the repository
 
