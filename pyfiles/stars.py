@@ -100,25 +100,7 @@ class Stars(CircleShape):
             i += 1
             
             
-    def update(self, dt):
-            keys = pygame.key.get_pressed()
-            boost = False
-            # friction will multiply by percent e.g. 0.95 which decreases velocity(gradual speed)
-            if keys:
-    
-                    if keys[pygame.K_LSHIFT] and keys[pygame.K_w]:
-                        boost = True
-                        
-                    if boost:
-                        self.accel += 100 * dt 
-                    if keys[pygame.K_w]:
-                        self.accel += 200 * dt
-                    if keys[pygame.K_a]:
-                        self.rotate(dt)
-                    if keys[pygame.K_s]:
-                        self.accel -= 200 * dt
-                    if keys[pygame.K_d]:
-                        self.rotate(-dt)
+ 
 class Star(CircleShape):
     def __init__(self, x: float, y: float, colors: str, radius: int) -> None:
         super().__init__(x,y, radius)

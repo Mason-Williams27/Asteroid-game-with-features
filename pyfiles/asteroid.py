@@ -76,3 +76,4 @@ class Asteroid(CircleShape):
     
         asteroid_1.velocity = asteroid_rotated_vector1 * 1.2
         asteroid_2.velocity = asteroid_rotated_vector2 * 1.2
+        return

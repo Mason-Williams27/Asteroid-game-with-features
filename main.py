@@ -170,7 +170,7 @@ def main():
             max, medium, min = score_dict.values()
             draw_text(f"YOUR SCORE", MENU_TEXT_FONT, TEXT_COLOR, 1024,150)
             # print(f"{max}\n{medium}\n{min}")
-            draw_text(f"{score_dict["max"], score_dict["med"], score_dict["min"]}", MENU_TEXT_FONT, TEXT_COLOR, 1024,250)
+            draw_text(f"Large {score_dict["max"]} Medium {score_dict["med"]} Small {score_dict["min"]}", MENU_TEXT_FONT, TEXT_COLOR, 1024,250)
             draw_text(f"{score_dict["max"] + score_dict["med"] + score_dict["min"]}", MENU_TEXT_FONT, TEXT_COLOR, 1024,200)
             
           
