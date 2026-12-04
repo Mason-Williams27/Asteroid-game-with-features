@@ -4,7 +4,8 @@ A classic arcade-style **Asteroids** game built with Python and Pygame.
 Navigate your spaceship, dodge incoming asteroids, and rack up points!
 
 <!-- Add a screenshot or GIF here -->
-![Game Screenshot](assets/screenshot.png)
+![Game Screenshot](images/Demo3.gif)
+![Game](images/Demo1.gif)
 
 ## 🎮 Features
 
@@ -63,5 +64,6 @@ pip install -r requirements.txt
 
 Run the game
 python main.py
+uv run main.py
 
 🕹️ Controls
